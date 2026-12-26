@@ -1,0 +1,9 @@
+# Preserve the release inputs byte for byte, including files copied into the app.
+* -text
+.gitattributes text eol=lf
+.gitignore text eol=lf
+README.md text eol=lf
+*.ico binary
+*.png binary
+*.jpg binary
+*.ogg binary

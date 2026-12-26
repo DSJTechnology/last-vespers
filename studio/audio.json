@@ -1,0 +1,146 @@
+{
+  "supper": {
+    "caption": {
+      "description": "Original instrumental medieval chamber folk game music for a small warm guild hall as a close-knit party comes home for supper. Lyrical, gentle, wistful then quietly hopeful at an unhurried lilting tempo. Finger-picked lute under low bowed viola and soft wooden flute, sparse hand percussion joins delicately halfway. Intimate acoustic space and expressive human phrasing. No vocals or sound effects. Return to the soft opening texture at the end for a loop."
+    },
+    "seconds": 86
+  },
+  "steel": {
+    "caption": {
+      "description": "Isolated close perspective sound effect library of real medieval sword strikes against steel armour. Several distinct attacks about a second apart, bright steel clinks and ringing impacts, with short whooshes into each hit. Dry studio, silent gaps. No music, no voices or background."
+    },
+    "seconds": 8
+  },
+  "block": {
+    "caption": {
+      "description": "Isolated game Foley library. Three heavy spaced impacts of a war hammer caught on a wooden shield with metal boss. Deep woody whump with a brief metallic clank and strap rattles. Clean and dry close microphone, silent between each hit."
+    },
+    "seconds": 6
+  },
+  "stone": {
+    "caption": {
+      "description": "Foley sound effects. Leather boots running steadily on hard flagstones, distinct dry heel and toe ticks with a soft swish of heavy cloth and faint jingling, close perspective, nothing else."
+    },
+    "seconds": 6
+  },
+  "wood": {
+    "caption": {
+      "description": "Foley, steady walking and running boot steps on creaky wooden floorboards. Close mic light creaks and hollow woody thumps with soft clothing movement, dry isolated sound, no music."
+    },
+    "seconds": 7
+  },
+  "spell": {
+    "caption": {
+      "description": "Sound effect samples of casting luminous healing magic. Several separated sparkling magical whooshes which swell and end in splashes of crystalline chime and prismatic shimmer, clean silence between spells, no instruments or backing track. Close perspective."
+    },
+    "seconds": 10
+  },
+  "ward": {
+    "caption": {
+      "description": "A series of different isolated defensive fantasy spell effects with clean gaps. A magical shield forms with a resonant glassy ring and a hollow airy low thud, then an ethereal shimmering dispel shatters like ice, then light bright cleansing sparkle. Silent background."
+    },
+    "seconds": 9
+  },
+  "toll": {
+    "caption": {
+      "description": "Three massive dark bronze church bell strikes with a hard metallic attack, the sound of one giant swinging cathedral bell in an abandoned, flooded city. Long haunting resonance. Isolated sound effect with quiet background, no music."
+    },
+    "seconds": 12
+  },
+  "water": {
+    "caption": {
+      "description": "Continuous ambient recording from inside an open flooded cloister: gentle water lapping over stone, sparse irregular drops and distant airy wind through hollow stone arches. Soft mid-distance stereo perspective, loopable at a constant level. No music or people."
+    },
+    "seconds": 26
+  },
+  "fire": {
+    "caption": {
+      "description": "Binaural room tone of a busy warm medieval inn. A close hearth fire steadily crackles and pops, distant indistinct crowd walla, occasional clinking tableware. No recognizable words, no music, steady and loopable."
+    },
+    "seconds": 26
+  },
+  "depths": {
+    "caption": {
+      "description": "Original instrumental dark fantasy exploration underscore. Slow, suspended, intimate low bowed strings, breathing wooden flute phrases over quiet glassy bowed metal and bass drum rolls like distant thunder. Sense of wonder and reverence in a flooded cloister. Gradual rise into mystery and return to opening mood for loop. No vocals."
+    },
+    "seconds": 92
+  },
+  "strife": {
+    "caption": {
+      "description": "Original instrumental fantasy RPG combat music, urgent yet restrained, in a flooded ruined bell foundry. Driving repeating low string figures and skin drums, high agile fiddle, brooding brass and delicate struck bronze. Dramatic swelling counterpoint and a short moment of silence before it gathers speed again. No vocals. Clear space for dialogue. End at same level as beginning for loop."
+    },
+    "seconds": 94
+  },
+  "hammer": {
+    "caption": {
+      "description": "Foley sample, several spaced blacksmith hammer taps on a steel anvil, crisp clinks trailing off with short metallic resonance, separated by silence in a small workshop. No other sounds."
+    },
+    "seconds": 6
+  },
+  "satchel": {
+    "caption": {
+      "description": "Leather satchel opening and a stream of small metal coins clinking on wood, hand rummages, several small soft metallic buckle clacks. Dry studio game Foley, no music."
+    },
+    "seconds": 7
+  },
+  "draught": {
+    "caption": {
+      "description": "Isolated Foley of a cork popping off a small potion bottle, liquid glugs and a drink swallowed, bottle tapped back onto a table. Clean dry sound effect."
+    },
+    "seconds": 5
+  },
+  "rift": {
+    "caption": {
+      "description": "Three separated fantasy sound effects. A sinister distorted rush of rushing wind swelling into a curse impact, a fiery magical explosion with a low cracking boom, an icy shattering bolt. Close isolated impacts and short tails, no voices or music."
+    },
+    "seconds": 10
+  },
+  "bow": {
+    "caption": {
+      "description": "Bowstring pulled taut with a dry creak then twang as an arrow whistles by and hits a wooden target. Three quick successive shots, sharp close perspective and short decay, silent background."
+    },
+    "seconds": 7
+  },
+  "cut": {
+    "caption": {
+      "description": "Isolated game sound effect library of fast sword swings, three individual cuts swishing through the air separated by silence. Succinct close-up swooshes of steel blade moving cleanly through air, no impacts, no ringing, no voice, no music."
+    },
+    "seconds": 5
+  },
+  "linen": {
+    "caption": {
+      "description": "Audio Foley of linen vestments rustling and leather belt creaking with a soft metallic jingle as a priest briskly turns and lands from a jump. Tight studio isolated swishes with quiet gaps and a delicate thump, no music or speech."
+    },
+    "seconds": 5
+  },
+  "door": {
+    "caption": {
+      "description": "Sound of a massive heavy wooden door opening on iron hinges, latch clunk and slow resonant creak followed by a slam shut with a deep rumbling bang. Perspective from a stone guild hall. No voices or music."
+    },
+    "seconds": 6
+  },
+  "spray": {
+    "caption": {
+      "description": "An isolated crystalline magic ice projectile impact, hard sharp shatter like breaking brittle ice with a distinct cold scattering tail. Studio game sound effect, no other sounds."
+    },
+    "seconds": 3.4
+  },
+  "chorus": {
+    "caption": {
+      "description": "An isolated fantasy game sound effect of a group healing spell succeeding. A broad warm breath of air rushing out like expanding wings followed by a radiant golden shimmering metallic twinkle, quick onset, a short sparkling tail resolving into silence. No voices or music."
+    },
+    "seconds": 4.2
+  },
+  "regent": {
+    "caption": {
+      "description": "Original instrumental game soundtrack for a healer confronting a towering crowned enemy in a flooded bronze cathedral. An urgent regal procession at a brisk, steady pace opens on dark low strings, breathy French horns, rolling frame drums and hammered dulcimer. A fragile solo viola passage gathers strength as tense rising figures in strings return, building into an expansive and bittersweet last stand. Acoustic orchestral tone and spacious hall, gently pulsing intensity, room for foreground sounds. No vocals or effects. Return to the opening marching pulse at the close."
+    },
+    "seconds": 130
+  },
+  "reunion": {
+    "caption": {
+      "description": "Original instrumental folk music for a fantasy RPG closing scene. Five tired friends around a table after a victory that cost something. A slowly swaying intimate acoustic trio of fingerpicked lute, a soft fiddle played low on the strings, and an occasional warm wooden flute. Tender and restrained, a moment of mourning that turns into quiet laughter. Leave space between phrases. Avoid vocals. No percussion. End in the soft lute texture of the opening."
+    },
+    "seconds": 80
+  }
+}

@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+<defs>
+<linearGradient id="leaf" x1="0" y1="0" x2=".67" y2="1"><stop stop-color="#ffda68"/><stop offset=".4" stop-color="#fff3b4"/><stop offset=".7" stop-color="#c38032"/><stop offset="1" stop-color="#ffdb7d"/></linearGradient>
+<radialGradient id="tide"><stop stop-color="#1d7e82"/><stop offset="1" stop-color="#091529"/></radialGradient>
+</defs>
+<path fill="url(#tide)" stroke="#291827" stroke-width="6" d="M128 5 Q149 25 183 26 L223 39 V129 Q222 204 128 248 Q34 204 33 129 V39 L73 26 Q107 25 128 5Z"/>
+<path fill="none" stroke="url(#leaf)" stroke-width="10" d="M128 9 Q149 29 183 30 L218 43 V126 Q216 200 128 242 Q40 200 38 126 V43 L73 30 Q107 29 128 9Z"/>
+<path fill="none" stroke="url(#leaf)" stroke-width="3" d="M128 24 Q146 40 180 41 L206 51 V126 Q205 192 128 228 Q51 192 50 126 V51 L76 41 Q110 40 128 24Z"/>
+<circle cx="128" cy="108" r="54" fill="none" stroke="url(#leaf)" stroke-width="13"/>
+<path fill="url(#leaf)" d="M128 35 L140 94 L190 108 L140 119 L128 208 L116 119 L66 108 L116 94Z"/>
+<path fill="#fcffea" d="M128 76 L133 102 L150 108 L133 113 L128 155 L123 113 L106 108 L123 102Z"/>
+<path fill="url(#leaf)" d="M60 161 Q74 180 107 178 L115 199 Q87 192 60 161Z M196 161 Q182 180 149 178 L141 199 Q169 192 196 161Z"/>
+</svg>

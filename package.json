@@ -1,0 +1,26 @@
+{
+  "name": "last-vespers",
+  "productName": "Last Vespers",
+  "version": "1.1.0",
+  "private": true,
+  "description": "The Names Under Brass",
+  "type": "module",
+  "main": "main.cjs",
+  "scripts": {
+    "bundle": "node studio/build.cjs",
+    "start": "npm run bundle && electron app",
+    "pack": "node studio/build.cjs --pack"
+  },
+  "dependencies": {
+    "@fontsource/alegreya-sans": "5.3.1",
+    "@fontsource/cormorant-garamond": "5.3.1",
+    "three": "0.188.0"
+  },
+  "devDependencies": {
+    "@resvg/resvg-js": "2.6.2",
+    "electron": "40.10.6",
+    "esbuild": "0.28.2",
+    "playwright": "1.60.0",
+    "resedit": "3.1.1"
+  }
+}

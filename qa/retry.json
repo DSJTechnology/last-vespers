@@ -1,0 +1,12 @@
+[
+  "w:3290 shot:door e wait:350 Space wait:300 shot:doorline",
+  "1 wait:1900 shot:bridge w:3000 passive:unhealed",
+  "aim r wait:1150 shot:recall-bram wait:1930 shot:only-bram hover:Nessa r wait:680 shot:recall-nessa aim wait:2320 shot:both-standing",
+  "5 wait:2750 5 wait:2750 g wait:1150 v wait:4130 shot:rested w:7800 wait:2600 shot:argument",
+  "wait:3900 shot:argument-full Space wait:300 Space wait:240 shot:counter Space wait:320 Space wait:250 shot:decision",
+  "1 wait:360 Space wait:230 shot:inquiry Space wait:330 Space wait:250 shot:inquiry2 1 wait:330 Space wait:300 shot:hold Space wait:470 shot:hold-ack j wait:400 shot:before-journal Escape w:2370 passive:failed",
+  "wait:430 shot:dead e wait:300 shot:rallied wait:1270 shot:readyagain j wait:380 shot:after-journal",
+  "Escape w:1900 orders:comeback wait:5500 shot:after-retry",
+  "wait:1450 shot:approach Space wait:310 Space wait:600 shot:memory",
+  "Space wait:370 Space wait:280 shot:reflection 2 wait:370 Space wait:240 shot:verdict Space wait:420 j wait:260 shot:recovered-journal end"
+]

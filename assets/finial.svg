@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 40 88">
+<defs><linearGradient id="bronze" x1="0" y1="0" x2=".24" y2="1"><stop stop-color="#edc372"/><stop offset=".23" stop-color="#ae6323"/><stop offset=".45" stop-color="#fae6a6"/><stop offset=".53" stop-color="#e9a94d"/><stop offset=".72" stop-color="#873d19"/><stop offset="1" stop-color="#fbd069"/></linearGradient>
+<path id="wing" d="M38 14Q25 15 26 1Q21 7 23 13Q14 14 14 28Q14 39 1 44L17 42Q21 36 20 29Q18 17 38 14Z" fill="url(#bronze)" stroke="#251313" stroke-width="1.6"/>
+<path id="inner" d="M19 22Q15 25 17 31Q18 36 11 41Q22 38 19 30Z" fill="#fff6a6"/>
+</defs>
+<use href="#wing"/><use href="#wing" transform="translate(0 88)scale(1 -1)"/>
+<use href="#inner"/><use href="#inner" transform="translate(0 88)scale(1 -1)"/>
+<path d="M3 44Q15 40 19 29Q21 42 29 44Q21 46 19 59Q15 48 3 44Z" fill="url(#bronze)" stroke="#55331a" stroke-width="1.1"/>
+<path d="M12 44L18 38L23 44L18 50Z" fill="#103c4e" stroke="#422008"/>
+<path d="M12 44L18 38L18 44H22L18 48Z" fill="#4ecacd"/>
+<path d="M14 44L18 39L18 42Z" fill="white"/>
+</svg>

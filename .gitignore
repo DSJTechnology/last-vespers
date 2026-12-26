@@ -1,0 +1,31 @@
+# Dependencies and local builds
+node_modules/
+/app/
+/release/
+/Delivery/
+/dist/
+*.zip
+
+# QA profiles, saves and recordings
+/qa/profiles/
+/review/
+*.webm
+*.mp4
+*.bak
+*.log
+*.save
+*.tmp
+
+# Machine-specific settings
+.env
+.env.*
+*.pem
+*.key
+.npmrc
+.vscode/
+.idea/
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db
+Desktop.ini
